@@ -77,6 +77,8 @@ KanIDM creates its own accounts and groups, with UUIDs in the reserved range `00
 
 Hiding them changes only the lists and counts, not the server.
 
-Help > Connection status shows the server version, session access and expiry, and each node's reachability.
+Help > Connection status shows the server version, session access and expiry, the certificate check, and each node's reachability.
+
+The Overview tab's Server card shows the certificate of the cluster URL: whether it verified (against the system roots or the cluster's CA file), the names it is for, its issuer and when it expires.
 
 Use `--tui` for the terminal. `--token-file FILE` (or `KANIDM_TOKEN_FILE`) supplies a service-account API token instead of signing in.
