@@ -17,7 +17,7 @@ Clusters can also be added, edited and removed from the File menu. Saving there 
 
     nodes = ["idm1.example.com", "idm2.example.com"]
 
-The app signs in with a dialog. Sessions are read-only until you re-authenticate for write mode, which the app asks for when a change needs it. With `cache = true` the session token is kept in a user-only file, `tokens.json` in the state directory, keyed by cluster URL.
+The app signs in with a dialog. Sessions are read-only until you re-authenticate for write mode, which the app asks for when a change needs it. With `cache = true` the session token is kept in a user-only file, `tokens.json` in the state directory, keyed by cluster URL. When the server no longer accepts a session the app says it has expired, rather than asking for a first sign-in.
 
 ## Tabs
 
