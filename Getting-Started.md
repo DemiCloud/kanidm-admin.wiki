@@ -1,0 +1,82 @@
+# Getting started
+
+Build with `make build`, then add a cluster to `kanidm-admin.toml` and run `build/kanidm-admin`.
+
+    default = "main"
+    user = "alice"
+    cache = true
+
+    [[cluster]]
+    name = "main"
+    url = "https://idm.example.com"
+    ca = "ca.pem"
+
+The file next to the executable wins (portable mode); otherwise it lives in the user config directory. `-c FILE` or `KANIDM_ADMIN_CONFIG` picks another file.
+
+Clusters can also be added, edited and removed from the File menu. Saving there keeps the previous file as `.bak` and drops comments. Server addresses must be `https://`; the app refuses a config file with any other. `nodes` lists per-node URLs, tried when `url` cannot be reached; a bare host name gets `https://`. The Overview tab shows whether each node answers.
+
+    nodes = ["idm1.example.com", "idm2.example.com"]
+
+The app signs in with a dialog. Sessions are read-only until you re-authenticate for write mode, which the app asks for when a change needs it. With `cache = true` the session token is kept in a user-only file, `tokens.json` in the state directory, keyed by cluster URL.
+
+## Tabs
+
+The Overview tab shows the server and its nodes, a clickable count tile for each kind of entry and who is signed in. On the other tabs, right-click a row or use the Edit menu to create, view or change entries. Double-click a cell to edit that field if it can be edited; otherwise the entry's details open. The File, Edit, View and Help menus cover clusters, entries, tabs and refresh (F5).
+
+| Tab | What it does |
+|---|---|
+| Users | People and service accounts: create, edit, validity, group membership, SSH keys, POSIX, reset links, API tokens, delete |
+| Groups | Table or tree: create, edit, members, POSIX, account policy, delete |
+| Clients | OAuth2: create, edit, redirect URLs, scope maps, secret, delete |
+| Recycle bin | List and restore deleted entries |
+
+## Search
+
+The search box filters the current table by its visible columns, ignoring case. There is no regex.
+
+| You type | Rows shown |
+|---|---|
+| `admin` | a field contains "admin" |
+| `res-*` | a field starts with "res-" |
+| `*-admin` | a field ends with "-admin" |
+| `res-* admin` | both terms match, each in any field |
+| `-access` | no field contains "access" |
+| `"alice smith"` | a field contains the whole phrase |
+
+## View options
+
+| View menu | Default | What it does |
+|---|---|---|
+| Columns | | Choose the fields shown in the current table |
+| Show service accounts | on | List service accounts on the Users tab |
+| Show built-in entries | off | List the accounts and groups KanIDM ships with |
+| Group tree | off | Show groups by membership |
+
+## State
+
+The window size, last tab, View choices and columns are saved in `window.json` in the state directory:
+
+| Install | State directory |
+|---|---|
+| Portable (config beside the executable) | `state/` beside the executable |
+| Linux | `$XDG_STATE_HOME/kanidm-admin` (default `~/.local/state/kanidm-admin`) |
+| Windows | `%LOCALAPPDATA%\kanidm-admin` |
+| Other | the user config directory's `kanidm-admin` |
+
+## Built-in entries
+
+KanIDM creates its own accounts and groups, with UUIDs in the reserved range `00000000-0000-0000-0000-*`. The app uses that range, not the name, to recognise them. Examples:
+
+| Entry | Role |
+|---|---|
+| `admin` | Server configuration, schema and integrations |
+| `idm_admin` | Manages people and groups |
+| `anonymous` | The account for unauthenticated access |
+| `system_admins`, `domain_admins` | Administer the server and the domain |
+| `idm_*` groups | Delegated permissions, such as `idm_admins`, `idm_all_persons`, `idm_all_accounts` |
+
+Hiding them changes only the lists and counts, not the server.
+
+Help > Connection status shows the server version, session access and expiry, and each node's reachability.
+
+Use `--tui` for the terminal. `--token-file FILE` (or `KANIDM_TOKEN_FILE`) supplies a service-account API token instead of signing in.
