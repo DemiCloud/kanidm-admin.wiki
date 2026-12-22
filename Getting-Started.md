@@ -21,7 +21,7 @@ The app signs in with a dialog. Sessions are read-only until you re-authenticate
 
 ## Tabs
 
-The Overview tab shows the server and its nodes, a clickable count tile for each kind of entry and who is signed in. On the other tabs, right-click a row or use the Edit menu to create, view or change entries. Double-click a cell to edit that field if it can be edited; otherwise the entry's details open. The File, Edit, View and Help menus cover clusters, entries, tabs and refresh (F5).
+The Overview tab shows the server and its nodes, a clickable count tile for each kind of entry and who is signed in. On the other tabs, right-click a row or use the Edit menu to create, view or change entries. Double-click a cell (or press F2 or Enter) to edit it. Text is edited in the table: Enter, Tab or clicking elsewhere saves, Esc cancels. Members, POSIX settings and validity open a dialog. Cells that cannot be edited open the entry's details. The File, Edit, View and Help menus cover clusters, entries, tabs and refresh (F5).
 
 | Tab | What it does |
 |---|---|
