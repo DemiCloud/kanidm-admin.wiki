@@ -21,7 +21,7 @@ The app signs in with a dialog. Sessions are read-only until you re-authenticate
 
 ## Tabs
 
-The Overview tab shows the server and its nodes, a clickable count tile for each kind of entry and who is signed in. On the other tabs, right-click a row or use the Edit menu to create, view or change entries. Double-click a cell (or press F2 or Enter) to edit it. Text is edited in the table: Enter, Tab or clicking elsewhere saves, Esc cancels. Changing a name asks for confirmation first, because it is the sign-in name. Members, POSIX settings and validity open a dialog. Cells that cannot be edited open the entry's details. The File, Edit, View and Help menus cover clusters, entries, tabs and refresh (F5).
+The Overview tab shows the server and its nodes, a clickable count tile for each kind of entry and who is signed in. On the other tabs, right-click a row or use the Edit menu to create, view or change entries. Double-click a cell (or press F2 or Enter) to edit it. Text is edited in the table: Enter, Tab or clicking elsewhere saves, Esc cancels. Changing a name asks for confirmation first, because it is the sign-in name. POSIX (No to Yes only, after a confirmation) and the login shell of a POSIX account are drop-downs; in the shell cell you can also type a path, and F4 or Alt+Down opens the list. Members, GID number and validity open a dialog. Cells that cannot be edited open the entry's details. The File, Edit, View and Help menus cover clusters, entries, tabs and refresh (F5).
 
 | Tab | What it does |
 |---|---|
