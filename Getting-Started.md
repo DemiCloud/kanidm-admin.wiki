@@ -25,7 +25,7 @@ The Overview tab shows the server and its nodes, a clickable count tile for each
 
 | Tab | What it does |
 |---|---|
-| Users | People and service accounts: create, edit, validity, group membership, SSH keys, POSIX, reset links, API tokens, delete |
+| Users | People and service accounts: create, edit, validity, group membership, SSH keys, POSIX, reset links (also as a QR code), API tokens, delete |
 | Groups | Table or tree: create, edit, members, POSIX, account policy, delete |
 | Clients | OAuth2: create, edit, redirect URLs, scope maps, secret, delete |
 | Recycle bin | List and restore deleted entries |
