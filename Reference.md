@@ -25,6 +25,9 @@ default = "home"   # cluster to connect to at start
 user = "alice"     # username filled in at sign-in
 cache = true       # keep me signed in
 
+[gui]
+theme = "dark"     # or "light", "high-contrast"; unset follows the desktop
+
 [[cluster]]
 name = "home"
 url = "https://idm.example.com"

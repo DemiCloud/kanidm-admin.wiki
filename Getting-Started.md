@@ -2,7 +2,7 @@
 
 ## Add a server
 
-Choose **File > Edit clusters…**, then **Add Cluster**. A *cluster* is one Kanidm deployment.
+Choose **Settings > Edit clusters…**, then **Add Cluster**. A *cluster* is one Kanidm deployment.
 
 | Field | Purpose |
 |---|---|
@@ -10,16 +10,24 @@ Choose **File > Edit clusters…**, then **Add Cluster**. A *cluster* is one Kan
 | URL | Address of the server, for example `https://idm.example.com`. HTTPS is required, and redirects are not followed: enter the final address |
 | Nodes | Optional. Individual nodes, one chip each, whose reachability the Overview reports |
 | CA file | Optional. PEM certificate of a private certificate authority |
-| Sign in as | Optional. Username filled in at sign-in, for all clusters |
-| Connect at start | Connect to this cluster when the application opens |
-| Keep me signed in | Save the session between runs, for all clusters |
 
-**File** also connects and disconnects. **File > Edit clusters…** lists the
+**File** connects and disconnects. **Settings > Edit clusters…** lists the
 clusters, to add, edit (also double-click or Enter) and remove them. To edit
 the file by hand, see [Reference](Reference#configuration-file).
 
 **File > Sign in** signs in to the connected cluster. **File > Sign out** ends the session on the server and forgets the saved sign-in.
 **Disconnect** keeps it, so reconnecting does not ask again.
+
+## Settings
+
+**Settings > Settings…** holds what applies whatever the cluster.
+
+| Field | Purpose |
+|---|---|
+| Theme | System (default), which follows the desktop, Dark, Light or High Contrast |
+| Connect at start | Cluster opened with the application. Automatic opens the only one, if there is just one |
+| Sign in as | Optional. Username filled in at sign-in |
+| Keep me signed in | Save the session between runs |
 
 ## Sign in
 
