@@ -23,7 +23,7 @@ Enter your username and password. If your account uses a one-time code, enter
 the current code or a backup code.
 
 On Windows, to sign in with a passkey or security key, enter your username,
-leave the password empty and follow the Windows prompt. The server URL you
+choose **Sign in with passkey** and follow the Windows prompt. The server URL you
 configured must match the server's `origin` setting. Passkey sign-in is not yet
 available on Linux.
 
