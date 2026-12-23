@@ -61,6 +61,10 @@ Write-mode sessions are never saved. Where no keyring is available, as is common
 under WSL, over SSH, on headless systems and on macOS, you stay signed in only
 until the application closes. The application tells you when this applies.
 
+A minute before a session expires, a system notification says so (an in-app
+message in the terminal and where notifications are unavailable). Clicking the
+notification lets you sign in again, which starts a new session.
+
 An expired session is reported as such, and you are asked to sign in again.
 
 > **Upgrading from 0.1.x:** the old unencrypted `tokens.json` is deleted, so you
