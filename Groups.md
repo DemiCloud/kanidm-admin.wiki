@@ -26,6 +26,12 @@ immediately.
 | Write mode expiry | How long write access lasts, in seconds |
 | Password min length | Shortest password allowed |
 | Minimum credential | `any`, `mfa`, `passkey` or `attested_passkey` |
+| Search result limit | Most entries one search may return |
+| Search filter test limit | Most entries the server may test while filtering a search |
+| Primary password fallback | Whether Unix and LDAP password sign-in may use the main password when no POSIX password is set |
+
+The WebAuthn attestation CA list is not offered, because the server does not
+return it in a form that can be edited. Use the `kanidm` command line for it.
 
 Raising the minimum credential to `passkey` also prevents affected accounts from
 signing in to kanidm-admin on Linux unless they have a FIDO2 USB security key
