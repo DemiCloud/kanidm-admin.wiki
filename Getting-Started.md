@@ -12,7 +12,8 @@ Choose **Settings > Edit clusters…**, then **Add Cluster**. A *cluster* is one
 | CA file | Optional. PEM certificate of a private certificate authority |
 
 **File** connects and disconnects. **Settings > Edit clusters…** lists the
-clusters, to add, edit (also double-click or Enter) and remove them. To edit
+clusters, to add, edit (also double-click or Enter) and remove them. The list
+shows each node by its short name. To edit
 the file by hand, see [Reference](Reference#configuration-file).
 
 **File > Sign in** signs in to the connected cluster. **File > Sign out** ends the session on the server and forgets the saved sign-in.

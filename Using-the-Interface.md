@@ -87,6 +87,11 @@ only: Kanidm 1.11 and 1.12 refuse every change to this list through their API.
 
 Right-click a deleted entry and choose **Restore**.
 
+## Help
+
+- Rest the mouse pointer over an option for an explanation of it.
+- **Help > Software bill of materials** lists what the program is built from.
+
 ## Terminal interface
 
 Run with `--tui`, or set `DEMIGLASS_BACKEND=tui`. The terminal interface is also
