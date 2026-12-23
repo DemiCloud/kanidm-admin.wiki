@@ -21,6 +21,7 @@ Double-click a row, or choose **Open**. A read-only session can view everything.
 | API tokens | Service accounts: tokens and password generation |
 | SSH keys | Public keys on the account |
 | POSIX | Shown when POSIX is on: GID, login shell and, for people, the POSIX password |
+| Sessions | People: login sessions, which can be revoked |
 | All attributes | The full entry |
 
 Changes on **Details** take effect when you choose **Save**. You are asked to
@@ -44,6 +45,18 @@ send it.
 
 Treat a reset link like a password: anyone who has it can set the account's
 credentials until it expires.
+
+## Sessions
+
+By default the server shows a person's sessions only to that person, so this
+tab is empty for other accounts, even for administrators, unless the server's
+access controls have been changed to allow it.
+
+For a person, **Sessions** lists the login sessions, newest first, with when
+each was issued, when it expires and its access. **Revoke** ends the selected
+one after a confirmation, and needs write mode. The session this app is using is
+marked *this app*; revoking it may sign the app out
+(not if entering write mode has since given the app a new session).
 
 ## API tokens
 
