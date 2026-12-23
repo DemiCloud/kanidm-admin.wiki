@@ -62,9 +62,23 @@ Some actions cannot be undone:
 
 - passwords, client secrets, API tokens and reset links;
 - POSIX settings;
+- changes to the password badlist;
 - restoring an entry from the recycle bin.
 
 Undo history is not saved when you quit.
+
+## Password badlist and denied names
+
+Both are in the **Edit** menu, on every tab. Members of `idm_admins` can see
+them; other accounts, `admin` included, are told that they cannot.
+
+**Password badlist** lists the passwords the server refuses. Type in **Search**
+to narrow the list. **Add** takes one password per line; spaces and commas are
+part of a password, and the server stores it in lower case. **Remove** takes out
+the selected password after you confirm. Changes need write mode.
+
+**Denied names** lists names that accounts and groups may not take. It is read
+only: Kanidm 1.11 and 1.12 refuse every change to this list through their API.
 
 ## Recycle bin
 
