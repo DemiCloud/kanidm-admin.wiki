@@ -8,6 +8,7 @@
 | Users | [People and service accounts](Users) |
 | Groups | [Groups](Groups), with privileged groups marked |
 | Clients | [OAuth2 clients](OAuth2-Clients) |
+| Sync accounts | [Sync accounts](Sync-Accounts) |
 | Recycle bin | Deleted entries |
 
 ## Overview
@@ -60,7 +61,8 @@ newest first. An entry that has since been changed elsewhere is left alone.
 
 Some actions cannot be undone:
 
-- passwords, client secrets, API tokens and reset links;
+- passwords, client secrets, RADIUS secrets, API and sync tokens and reset links;
+- anything done to a sync account;
 - POSIX settings;
 - changes to the password badlist;
 - restoring an entry from the recycle bin.

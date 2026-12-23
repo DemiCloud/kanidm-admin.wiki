@@ -21,6 +21,7 @@ Double-click a row, or choose **Open**. A read-only session can view everything.
 | API tokens | Service accounts: tokens and password generation |
 | SSH keys | Public keys on the account |
 | POSIX | Shown when POSIX is on: GID, login shell and, for people, the POSIX password |
+| RADIUS | People: the RADIUS secret |
 | Sessions | People: login sessions, which can be revoked |
 | All attributes | The full entry |
 
@@ -45,6 +46,15 @@ send it.
 
 Treat a reset link like a password: anyone who has it can set the account's
 credentials until it expires.
+
+## RADIUS secret
+
+On the **RADIUS** tab, **Show secret** reveals a person's RADIUS secret, if one
+is set, with a button to copy it. **Generate** creates one, **Regenerate**
+replaces it and **Delete secret** removes it. Changes need write mode and cannot
+be undone.
+
+By default `idm_admin` can do this; `admin` sees no secret, even when one is set.
 
 ## Sessions
 
