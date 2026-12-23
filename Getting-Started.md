@@ -17,7 +17,7 @@ Clusters can also be added, edited and removed from the File menu. Saving there 
 
     nodes = ["idm1.example.com", "idm2.example.com"]
 
-The app signs in with a dialog. Sessions are read-only until you re-authenticate for write mode, which the app asks for when a change needs it. With `cache = true` the session token is kept in a user-only file, `tokens.json` in the state directory, keyed by cluster URL. When the server no longer accepts a session the app says it has expired, rather than asking for a first sign-in.
+The app signs in with a dialog. Sessions are read-only until you re-authenticate for write mode, which the app asks for when a change needs it. With `cache = true` the session token is kept in `sessions.bin` in the state directory, keyed by cluster URL and encrypted with a key the operating system holds (DPAPI on Windows, the Secret Service, such as GNOME Keyring or KWallet, on Linux). Where there is no keyring (often WSL, SSH and headless machines, and macOS) the session is kept only until the app closes. The unencrypted `tokens.json` of 0.1.x is deleted, so you sign in once after upgrading. When the server no longer accepts a session the app says it has expired, rather than asking for a first sign-in.
 
 ## Tabs
 
