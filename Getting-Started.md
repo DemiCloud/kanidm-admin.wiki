@@ -2,19 +2,20 @@
 
 ## Add a server
 
-Choose **File > Add cluster**. A *cluster* is one Kanidm deployment.
+Choose **File > Edit clusters…**, then **Add Cluster**. A *cluster* is one Kanidm deployment.
 
 | Field | Purpose |
 |---|---|
 | Name | Label shown in the Connect menu |
 | URL | Address of the server, for example `https://idm.example.com`. HTTPS is required, and redirects are not followed: enter the final address |
-| Node URLs | Optional. Individual nodes, whose reachability the Overview reports |
+| Nodes | Optional. Individual nodes, one chip each, whose reachability the Overview reports |
 | CA file | Optional. PEM certificate of a private certificate authority |
 | Sign in as | Optional. Username filled in at sign-in, for all clusters |
 | Connect at start | Connect to this cluster when the application opens |
 | Keep me signed in | Save the session between runs, for all clusters |
 
-**File** also connects to, disconnects from, edits and removes clusters. To edit
+**File** also connects and disconnects. **File > Edit clusters…** lists the
+clusters, to add, edit (also double-click or Enter) and remove them. To edit
 the file by hand, see [Reference](Reference#configuration-file).
 
 **File > Sign in** signs in to the connected cluster. **File > Sign out** ends the session on the server and forgets the saved sign-in.
