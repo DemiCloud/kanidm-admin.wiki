@@ -48,5 +48,5 @@ Resetting a secret stops the application working until you give it the new one.
 
 Type a file path or web address, choose **Browse...**, or drop a file onto the
 window. PNG, JPEG, GIF, WebP and SVG are accepted, up to 256 KiB and 1024x1024.
-Dragging an image out of a web browser does not work yet on Linux; paste its
-address instead. Image changes cannot be undone.
+On Linux you can also drag an image from a web browser. If a drop is refused,
+paste the image's address instead. Image changes cannot be undone.
