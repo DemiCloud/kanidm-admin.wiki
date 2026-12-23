@@ -28,7 +28,7 @@ immediately.
 | Minimum credential | `any`, `mfa`, `passkey` or `attested_passkey` |
 
 Raising the minimum credential to `passkey` also prevents affected accounts from
-signing in to kanidm-admin, which does not support passkeys.
+signing in to kanidm-admin on Linux, where passkeys are not yet supported.
 
 ## POSIX
 

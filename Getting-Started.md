@@ -22,8 +22,13 @@ the file by hand, see [Reference](Reference#configuration-file).
 Enter your username and password. If your account uses a one-time code, enter
 the current code or a backup code.
 
-Passkey sign-in is not supported. Alternatively, supply the API token of a
-service account with `--token-file` or `KANIDM_TOKEN_FILE`.
+On Windows, to sign in with a passkey or security key, enter your username,
+leave the password empty and follow the Windows prompt. The server URL you
+configured must match the server's `origin` setting. Passkey sign-in is not yet
+available on Linux.
+
+Alternatively, supply the API token of a service account with `--token-file` or
+`KANIDM_TOKEN_FILE`.
 
 ## Write mode
 
