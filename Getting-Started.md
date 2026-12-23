@@ -17,7 +17,7 @@ Choose **File > Add cluster**. A *cluster* is one Kanidm deployment.
 **File** also connects to, disconnects from, edits and removes clusters. To edit
 the file by hand, see [Reference](Reference#configuration-file).
 
-**File > Sign out** ends the session on the server and forgets the saved sign-in.
+**File > Sign in** signs in to the connected cluster. **File > Sign out** ends the session on the server and forgets the saved sign-in.
 **Disconnect** keeps it, so reconnecting does not ask again.
 
 ## Sign in
