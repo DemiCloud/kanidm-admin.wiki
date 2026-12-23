@@ -25,10 +25,14 @@ the file by hand, see [Reference](Reference#configuration-file).
 Enter your username and password. If your account uses a one-time code, enter
 the current code or a backup code.
 
-On Windows, to sign in with a passkey or security key, enter your username,
-choose **Sign in with passkey** and follow the Windows prompt. The server URL you
-configured must match the server's `origin` setting. Passkey sign-in is not yet
-available on Linux.
+To sign in with a passkey or security key, enter your username and choose
+**Sign in with passkey**. The server URL you configured must match the server's
+`origin` setting.
+
+- **Windows:** follow the Windows prompt.
+- **Linux** (not in v0.4.0): plug in one FIDO2 USB security key, enter its PIN
+  when asked and touch it. This needs the FIDO udev rules (systemd 252 or later,
+  or `libfido2`). Phones and password-manager passkeys do not work on Linux.
 
 Alternatively, supply the API token of a service account with `--token-file` or
 `KANIDM_TOKEN_FILE`.
