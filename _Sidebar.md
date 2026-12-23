@@ -8,6 +8,8 @@
 - [Groups](Groups)
 - [OAuth2 clients](OAuth2-Clients)
 - [Sync accounts](Sync-Accounts)
+- [Security](Security)
+- [Compatibility](Compatibility)
 - [Reference](Reference)
 
 **Development**

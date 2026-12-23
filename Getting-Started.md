@@ -16,7 +16,7 @@ clusters, to add, edit (also double-click or Enter) and remove them. The list
 shows each node by its short name. To edit
 the file by hand, see [Reference](Reference#configuration-file).
 
-**File > Sign in** signs in to the connected cluster. **File > Sign out** ends the session on the server and forgets the saved sign-in.
+**File > Sign in** signs in to the connected cluster. **File > Sign out** ends your sessions on the server and forgets the saved sign-in.
 **Disconnect** keeps it, so reconnecting does not ask again.
 
 ## Settings
@@ -82,6 +82,8 @@ An expired session is reported as such, and you are asked to sign in again.
 
 > **Upgrading from 0.1.x:** the old unencrypted `tokens.json` is deleted, so you
 > need to sign in once.
+
+See [Security](Security) for how credentials are handled.
 
 ## Check the connection
 

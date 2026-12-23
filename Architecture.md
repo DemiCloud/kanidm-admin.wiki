@@ -16,7 +16,8 @@ Two rules shape the design:
 ## Testing
 
 `make vet test` runs the checks and unit tests against fake servers. `make compat`
-runs opt-in tests against throwaway Kanidm servers on the loopback interface.
+runs opt-in tests against throwaway Kanidm servers on the loopback interface; see
+[Compatibility](Compatibility) for the releases tested.
 
 Further notes are in
 [`docs/dev`](https://github.com/DemiCloud/kanidm-admin/tree/main/docs/dev).
