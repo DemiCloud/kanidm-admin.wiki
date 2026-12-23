@@ -58,6 +58,7 @@ Your choices, the last tab and the window size are remembered.
 
 **Edit > Undo** (Ctrl+Z) reverses changes made since the application started,
 newest first. An entry that has since been changed elsewhere is left alone.
+Editing a cluster's name or URL, or removing it, forgets its undo history.
 
 Some actions cannot be undone:
 

@@ -16,7 +16,7 @@ Double-click a group, or choose **Open**.
 | All attributes | The full entry |
 
 **Details** and **Policy** apply when you choose **Save**. Member changes apply
-immediately.
+immediately. Changing the name asks you to confirm first.
 
 ## Account policy
 

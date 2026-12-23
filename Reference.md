@@ -9,7 +9,7 @@ kanidm-admin [flags]
 | Flag | Description |
 |---|---|
 | `-c`, `--config FILE` | Configuration file (`KANIDM_ADMIN_CONFIG`) |
-| `--token-file F` | Read the API token from a file (`KANIDM_TOKEN_FILE`) |
+| `--token-file F` | Read the API token for the starting cluster from a file (`KANIDM_TOKEN_FILE`) |
 | `--insecure` | Skip TLS certificate verification (testing only) |
 | `--tui` | Use the terminal interface |
 | `-V`, `--version` | Print the version |

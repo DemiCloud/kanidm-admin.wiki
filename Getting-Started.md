@@ -7,7 +7,7 @@ Choose **File > Add cluster**. A *cluster* is one Kanidm deployment.
 | Field | Purpose |
 |---|---|
 | Name | Label shown in the Connect menu |
-| URL | Address of the server, for example `https://idm.example.com`. HTTPS is required |
+| URL | Address of the server, for example `https://idm.example.com`. HTTPS is required, and redirects are not followed: enter the final address |
 | Node URLs | Optional. Individual nodes, whose reachability the Overview reports |
 | CA file | Optional. PEM certificate of a private certificate authority |
 | Sign in as | Optional. Username filled in at sign-in, for all clusters |
@@ -36,7 +36,8 @@ To sign in with a passkey or security key, enter your username and choose
   Linux support has not been tested with a real security key.
 
 Alternatively, supply the API token of a service account with `--token-file` or
-`KANIDM_TOKEN_FILE`.
+`KANIDM_TOKEN_FILE`. The token is sent only to the cluster that connects at start,
+or the first one you connect to if none does.
 
 ## Write mode
 
@@ -57,7 +58,9 @@ held by the operating system:
 | Windows | Data Protection API (DPAPI) |
 | Linux | Secret Service keyring |
 
-Write-mode sessions are never saved. Where no keyring is available, as is common
+Write-mode sessions are never saved, including sessions that have write access
+from the moment you sign in (such as `idm_admin` with a server-generated
+password). Where no keyring is available, as is common
 under WSL, over SSH, on headless systems and on macOS, you stay signed in only
 until the application closes. The application tells you when this applies.
 

@@ -43,7 +43,8 @@ To delete a client, right-click it and choose **Delete**.
 
 ## Images
 
-The **Image** tab shows the current image. Type a file path or web address,
+The **Image** tab shows the current image. Type a file path or `https://` address
+(redirects to plain HTTP are refused),
 choose **Browse...**, or drop a file onto the window while the tab is open, then
 choose **Upload**. **Remove** deletes the image. PNG, JPEG, GIF, WebP and SVG
 are accepted, up to 256 KiB and 1024x1024. On Linux you can also drag an image
