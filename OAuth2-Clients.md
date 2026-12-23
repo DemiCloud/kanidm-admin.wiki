@@ -22,7 +22,7 @@ Double-click a client, or right-click it and choose **Open**:
 |---|---|
 | Details | Name, display name, landing page and the [settings](#settings); **Save** writes what changed. Confidential clients also have **Show secret** and **Reset secret** |
 | Redirect URLs | The addresses users may return to |
-| Scope maps | Scopes granted to a group: pick the usual ones or type your own, shown as removable chips |
+| Scope maps | Scopes granted to a group: pick the usual ones or type your own, shown as removable chips. Select a map and press Edit, or double click it, to change its scopes |
 | Extra scopes | Supplementary scope maps |
 | Claim maps | Extra claim values for a group's members |
 | Image | The image shown for the application |
