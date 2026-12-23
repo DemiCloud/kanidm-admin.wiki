@@ -60,7 +60,7 @@ held by the operating system:
 
 Write-mode sessions are never saved, including sessions that have write access
 from the moment you sign in (such as `idm_admin` with a server-generated
-password). Where no keyring is available, as is common
+password); the application says so when you sign in. Where no keyring is available, as is common
 under WSL, over SSH, on headless systems and on macOS, you stay signed in only
 until the application closes. The application tells you when this applies.
 
