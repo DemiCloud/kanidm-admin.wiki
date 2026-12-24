@@ -41,11 +41,14 @@ at once. Each addition can be undone on its own.
 ## Credentials
 
 For a person, the **Credentials** tab lists the password, TOTP codes, backup
-codes and passkeys that are set. Select one and choose **Remove** to delete it
-after a confirmation. Removal needs write mode and cannot be undone. Removing
+codes and passkeys that are set. Right-click one and choose **Remove**, or
+select it and press Delete, to delete it after a confirmation. Removal needs write mode and cannot be undone. Removing
 the password removes its second factors with it; passkeys stay. The server
 refuses to remove a single item if what is left would break the account
 policy, such as the only second factor where one is required.
+
+If the account you signed in with may not see a password, the tab says
+**Password not visible to this account** and lists only the passkeys.
 
 kanidm-admin never sets a person's credentials. **Generate Reset Link** creates a link, also shown as a QR code,
 with which they set their own credentials. **Email Reset Link** has the server
@@ -73,8 +76,8 @@ password; use of an API token is not listed.
 
 **Sessions** lists the login sessions, newest first, with when
 each was issued, when it expires and its access, **Read** or
-**Read/Write**. **Revoke** ends the selected one after a confirmation, and needs
-write mode. The session kanidm-admin is using is marked **This session** in the
+**Read/Write**. To end one, right-click it and choose **Revoke**, or select it
+and press Delete. This asks for confirmation and needs write mode. The session kanidm-admin is using is marked **This session** in the
 **Current** column; revoking it may sign the app out (not if entering write mode
 has since given the app a new session).
 
@@ -82,11 +85,14 @@ has since given the app a new session).
 
 For a service account, create a token with a label, an optional expiry date and,
 if needed, write access. The token is shown once, so store it immediately.
-Destroying a token stops anything that uses it.
+To destroy one, right-click it and choose **Remove**, or select it and press
+Delete. Destroying a token stops anything that uses it.
 
 The same tab says whether the account has a password. **Generate Password**
 sets a new random one, shown once. **Remove Password** deletes it; API tokens
-keep working.
+keep working. An account that may list the tokens but not see the password,
+such as `admin` looking at a service account, shows **Password not visible to
+this account** instead.
 
 ## POSIX
 

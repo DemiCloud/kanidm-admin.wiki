@@ -23,6 +23,8 @@ within 30 days, are listed separately.
 ## Working with tables
 
 - **Actions:** right-click a row, or use the **Edit** menu.
+- **Lists in a dialog**, such as members, keys or tokens: right-click a row to
+  edit or remove it. Delete also removes the selected row, after a confirmation.
 - **Create:** use **Edit > New**.
 - **Edit a cell:** double-click it, or press F2 or Enter. Enter, Tab or clicking
   elsewhere saves; Esc cancels. Greyed cells are read-only.
@@ -77,8 +79,8 @@ them; other accounts, `admin` included, are told that they cannot.
 
 **Password badlist** lists the passwords the server refuses. Type in **Search**
 to narrow the list. **Add** takes one password per line; spaces and commas are
-part of a password, and the server stores it in lower case. **Remove** takes out
-the selected password after you confirm. Changes need write mode.
+part of a password, and the server stores it in lower case. To take a password
+out, right-click it and choose **Remove**, then confirm. Changes need write mode.
 
 **Denied names** lists names that accounts and groups may not take. It is read
 only: Kanidm 1.11 and 1.12 refuse every change to this list through their API.
