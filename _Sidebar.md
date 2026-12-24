@@ -11,6 +11,7 @@
 - [Sync accounts](Sync-Accounts)
 - [Domain settings](Domain-Settings)
 - [Messages and features](Messages-and-Features)
+- [Raw entries and export](Raw-Entries-and-Export)
 - [Security](Security)
 - [Compatibility](Compatibility)
 - [Reference](Reference)
