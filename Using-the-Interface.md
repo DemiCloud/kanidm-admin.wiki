@@ -8,6 +8,7 @@
 | Users | [People and service accounts](Users) |
 | Groups | [Groups](Groups), with privileged groups marked |
 | Clients | [OAuth2 clients](OAuth2-Clients) |
+| Applications | [Applications](Applications) |
 | Sync accounts | [Sync accounts](Sync-Accounts) |
 | Recycle bin | Deleted entries |
 

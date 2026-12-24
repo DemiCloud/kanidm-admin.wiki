@@ -13,6 +13,7 @@ kanidm-admin is a desktop and terminal client for administering
 | [Users and service accounts](Users) | Accounts, credentials, keys and tokens |
 | [Groups](Groups) | Members, policy and POSIX settings |
 | [OAuth2 clients](OAuth2-Clients) | Redirect URLs, scope maps and secrets |
+| [Applications](Applications) | Services that take passwords of their own |
 | [Sync accounts](Sync-Accounts) | Sync tokens, yielded attributes, finalise and terminate |
 | [Security](Security) | Credential handling, TLS and sign-out |
 | [Compatibility](Compatibility) | Kanidm releases tested |
