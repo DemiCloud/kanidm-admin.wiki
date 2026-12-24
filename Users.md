@@ -65,10 +65,11 @@ are visible to its administrators. They come from signing in with its
 password; use of an API token is not listed.
 
 **Sessions** lists the login sessions, newest first, with when
-each was issued, when it expires and its access. **Revoke** ends the selected
-one after a confirmation, and needs write mode. The session this app is using is
-marked *this app*; revoking it may sign the app out
-(not if entering write mode has since given the app a new session).
+each was issued, when it expires and its access, **Read-only** or
+**Read/write**. **Revoke** ends the selected one after a confirmation, and needs
+write mode. The session kanidm-admin is using is marked **This session** in the
+**Current** column; revoking it may sign the app out (not if entering write mode
+has since given the app a new session).
 
 ## API tokens
 
