@@ -22,7 +22,7 @@ Double-click a row, or choose **Open**. A read-only session can view everything.
 | Certificates | Client certificates of a person |
 | POSIX | Shown when POSIX is on: GID, login shell and, for people, the POSIX password |
 | RADIUS | People: the RADIUS secret |
-| Sessions | Login sessions, which can be revoked |
+| Sessions | Service accounts: login sessions, which can be revoked |
 | All attributes | The full entry |
 
 Changes on **Details** take effect when you choose **Save**. You are asked to
@@ -81,11 +81,10 @@ By default `idm_admin` can do this; `admin` sees no secret, even when one is set
 
 ## Sessions
 
-By default the server shows a person's sessions only to that person, so this
-tab is empty for other accounts, even for administrators, unless the server's
-access controls have been changed to allow it. A service account's sessions
-are visible to its administrators. They come from signing in with its
-password; use of an API token is not listed.
+Only service accounts have this tab: by default the server shows a person's
+sessions to nobody but that person. A service account's sessions are visible to
+its administrators. They come from signing in with its password; use of an API
+token is not listed.
 
 **Sessions** lists the login sessions, newest first, with when
 each was issued, when it expires and its access, **Read** or
