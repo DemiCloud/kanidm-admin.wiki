@@ -46,8 +46,9 @@ the password removes its second factors with it; passkeys stay. The server
 refuses to remove a single item if what is left would break the account
 policy, such as the only second factor where one is required.
 
-If the account you signed in with may not see a password, the tab says
-**Password not visible to this account** and lists only the passkeys.
+If the account you signed in with may not see a password, the Password row says
+**Not visible to this account**. The server does not tell that account whether
+one is set, and the row offers nothing.
 
 kanidm-admin never sets a person's credentials. **Generate Reset Link** creates a link, also shown as a QR code,
 with which they set their own credentials. **Email Reset Link** has the server
@@ -95,8 +96,9 @@ password leaves the tokens. A password row also offers **Generate New
 Password**.
 
 An account that may list the tokens but not see the password, such as `admin`
-looking at a service account, shows **Password not visible to this account** and
-lists only the tokens.
+looking at a service account, shows a Password row saying **Not visible to this
+account**, set or not, above the tokens. Sign in as an account that may see it,
+such as `idm_admin`, to find out.
 
 ## POSIX
 
