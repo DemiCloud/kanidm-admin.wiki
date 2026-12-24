@@ -17,8 +17,8 @@ Double-click a row, or choose **Open**. A read-only session can view everything.
 |---|---|
 | Details | Names, email, legal name (people) or *Managed by* (service accounts), validity dates and POSIX |
 | Groups | Direct and inherited membership, with privileged groups marked |
-| Credentials | People: credential types and reset links |
-| API tokens | Service accounts: tokens and password generation |
+| Credentials | People: what is set, removal and reset links |
+| API tokens | Service accounts: tokens and the password |
 | SSH keys | Public keys on the account |
 | POSIX | Shown when POSIX is on: GID, login shell and, for people, the POSIX password |
 | RADIUS | People: the RADIUS secret |
@@ -40,7 +40,14 @@ at once. Each addition can be undone on its own.
 
 ## Credentials
 
-For a person, **Generate Reset Link** creates a link, also shown as a QR code,
+For a person, the **Credentials** tab lists the password, TOTP codes, backup
+codes and passkeys that are set. Select one and choose **Remove** to delete it
+after a confirmation. Removal needs write mode and cannot be undone. Removing
+the password removes its second factors with it; passkeys stay. The server
+refuses to remove a single item if what is left would break the account
+policy, such as the only second factor where one is required.
+
+kanidm-admin never sets a person's credentials. **Generate Reset Link** creates a link, also shown as a QR code,
 with which they set their own credentials. **Email Reset Link** has the server
 send it.
 
@@ -76,6 +83,10 @@ has since given the app a new session).
 For a service account, create a token with a label, an optional expiry date and,
 if needed, write access. The token is shown once, so store it immediately.
 Destroying a token stops anything that uses it.
+
+The same tab says whether the account has a password. **Generate Password**
+sets a new random one, shown once. **Remove Password** deletes it; API tokens
+keep working.
 
 ## POSIX
 
