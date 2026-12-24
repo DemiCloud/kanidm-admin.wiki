@@ -10,7 +10,9 @@ list. Changes need write mode.
 
 **Edit > New > Sync account** asks for a name and an optional description.
 
-Double-click a row, or choose **Open**. **Yielded attributes** lists what Kanidm
+Double-click a row, or choose **Open**, to change the name, the description and
+the **Credential portal URL**, where users of imported entries change their
+credentials. An emptied description or URL is removed. **Yielded attributes** lists what Kanidm
 and users may change on imported entries; all other attributes belong to the
 sync source. Separate names with spaces or commas and choose **Save**.
 
