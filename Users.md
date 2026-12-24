@@ -19,6 +19,7 @@ Double-click a row, or choose **Open**. A read-only session can view everything.
 | Groups | Direct and inherited membership, with privileged groups marked |
 | Credentials | What is set and its removal; reset links for people, API tokens for service accounts |
 | SSH keys | Public keys on the account |
+| Certificates | Client certificates of a person |
 | POSIX | Shown when POSIX is on: GID, login shell and, for people, the POSIX password |
 | RADIUS | People: the RADIUS secret |
 | Sessions | Login sessions, which can be revoked |
@@ -56,6 +57,18 @@ send it.
 
 Treat a reset link like a password: anyone who has it can set the account's
 credentials until it expires.
+
+## Client certificates
+
+The **Certificates** tab of a person lists the certificates they can
+authenticate with: subject, expiry date and SHA-256 fingerprint.
+
+**Add Certificate** takes a PEM file holding one certificate. A file that also
+holds a private key is refused, so the key is never sent. Right-click a
+certificate to remove it. Both can be undone with **Edit > Undo**.
+
+Managing certificates needs `idm_client_certificate_admins`, which
+`idm_admins` belong to. Other accounts see an empty list.
 
 ## RADIUS secret
 
