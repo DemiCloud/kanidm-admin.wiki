@@ -26,13 +26,13 @@ On Linux, make the file executable with `chmod +x`.
 
 ## macOS
 
-The macOS builds start with v0.7.0 and need macOS 12 or later.
+The macOS builds need macOS 12 or later.
 Unzip the download and move `kanidm-admin.app` where you like. The app is not
 signed with a developer certificate or notarised, so macOS blocks a downloaded
 copy until you allow it in **System Settings > Privacy & Security**.
 
-Sign-ins are not saved and passkeys and security keys do not work. The builds
-have not been tried on a Mac by hand.
+Passkeys and security keys do not work. Saved sign-ins use the login keychain,
+from v0.7.1. The builds have not been tried on a Mac by hand.
 
 ## Building from source
 

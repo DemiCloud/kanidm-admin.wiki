@@ -18,8 +18,9 @@ How kanidm-admin handles credentials.
 - The configuration file holds no secrets.
 - Sessions stay in memory unless **Keep me signed in** is on. They are then
   stored encrypted with AES-256-GCM, under a key held by the operating system:
-  DPAPI on Windows, the Secret Service keyring on Linux. Without one, and always on macOS,
-  nothing is written.
+  DPAPI on Windows, the Secret Service keyring on Linux, the login keychain on
+  macOS. Without one, nothing is written. On macOS the key is read through
+  `/usr/bin/security`, so other programs run by your user can read it too.
 - Write-mode sessions are never saved.
 - An API token given with `--token-file` or `KANIDM_TOKEN_FILE` is read, never
   copied, and sent to one cluster only. Protect the file yourself.

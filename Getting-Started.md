@@ -68,11 +68,12 @@ held by the operating system:
 |---|---|
 | Windows | Data Protection API (DPAPI) |
 | Linux | Secret Service keyring |
+| macOS | Login keychain (from v0.7.1) |
 
 Write-mode sessions are never saved, including sessions that have write access
 from the moment you sign in (such as `idm_admin` with a server-generated
 password); the application says so when you sign in. Where no keyring is available, as is common
-under WSL, over SSH, on headless systems and on macOS, you stay signed in only
+under WSL, over SSH and on headless systems, you stay signed in only
 until the application closes. The application tells you when this applies.
 
 A minute before a session expires, a system notification says so (an in-app
