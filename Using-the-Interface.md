@@ -68,6 +68,7 @@ Some actions cannot be undone:
 - anything done to a sync account;
 - POSIX settings;
 - changes to the password badlist;
+- [domain settings](Domain-Settings);
 - restoring an entry from the recycle bin.
 
 Undo history is not saved when you quit.

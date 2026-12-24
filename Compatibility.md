@@ -26,6 +26,7 @@ interface.
 - Recycle bin, password badlist, denied names and sync accounts.
 - Sign-in with password and one-time or backup code, and with a passkey (a
   software authenticator, not hardware). A signed-out session is rejected.
+- Domain settings, where the release has them.
 - Undo.
 
 These tests call the client and application code. They do not drive the window
