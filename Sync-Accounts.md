@@ -23,6 +23,11 @@ and shows the token once, so store it immediately. An account has one token:
 generating another replaces it, and the sync tool stops working until it has the
 new one. **Destroy token** removes it.
 
+## Force refresh
+
+**Edit > Force refresh** makes the sync tool send every entry again on its next
+run.
+
 ## Finalise and terminate
 
 Both remove the sync account and **cannot be undone**.
