@@ -121,6 +121,12 @@ account this **cannot be reversed**.
 Removing POSIX from a person deletes the GID number, login shell and POSIX
 password, and requires membership of `idm_admins`. Undo cannot restore them.
 
+## Test message
+
+**Send Test Message** on a person's menu queues a test email to that person, to
+check that the server can send mail. They need a mail address. See
+[Messages and features](Messages-and-Features).
+
 ## Delete
 
 **Delete** moves the account to the [recycle bin](Using-the-Interface#recycle-bin).

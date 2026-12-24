@@ -10,6 +10,7 @@
 - [Applications](Applications)
 - [Sync accounts](Sync-Accounts)
 - [Domain settings](Domain-Settings)
+- [Messages and features](Messages-and-Features)
 - [Security](Security)
 - [Compatibility](Compatibility)
 - [Reference](Reference)
