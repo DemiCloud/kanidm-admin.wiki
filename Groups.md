@@ -30,8 +30,9 @@ immediately. Changing the name asks you to confirm first.
 | Search filter test limit | Most entries the server may test while filtering a search |
 | Primary password fallback | Whether Unix and LDAP password sign-in may use the main password when no POSIX password is set |
 
-The WebAuthn attestation CA list is not offered, because the server does not
-return it in a form that can be edited. Use the `kanidm` command line for it.
+**Set CA list** takes a JSON file, such as one made with `fido-mds-tool`, that
+names the makers whose security keys may be used. **Clear CA list** removes it.
+The server does not let the list be read back, so neither can be undone.
 
 Raising the minimum credential to `passkey` also prevents affected accounts from
 signing in to kanidm-admin on Linux unless they have a FIDO2 USB security key
