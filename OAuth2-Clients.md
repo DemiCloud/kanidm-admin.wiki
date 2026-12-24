@@ -25,6 +25,7 @@ Double-click a client, or right-click it and choose **Open**:
 | Scope maps | Scopes granted to a group. Choose the group from the list, filtered as you type. For scopes, pick the usual ones or type your own, shown as removable chips. Select a map and press Edit, or double click it, to change its scopes |
 | Extra scopes | Supplementary scope maps |
 | Claim maps | Extra claim values for a group's members; the group is chosen from the same filtered list. Select a map and press Edit, or double click it, to change its values, shown as removable chips, and how they are joined (the join applies to the whole claim) |
+| Keys | The keys that sign and encrypt the client's tokens. **Rotate Keys** makes new ones and keeps old tokens valid; **Revoke** stops a key's tokens at once. Neither can be undone |
 | Image | The image shown for the application |
 | All attributes | Everything the server returns |
 
@@ -38,8 +39,12 @@ To delete a client, right-click it and choose **Delete**.
 | Require PKCE | Confidential | On |
 | Ask users for consent | Confidential | On |
 | Allow localhost redirects | Public | Off |
+| Device sign-in | Both | Off |
 | Short usernames | Both | Off |
 | Sign tokens with RS256 | Both | Off |
+
+**Refresh token lifetime** is in seconds; empty uses the server's default. It needs
+Kanidm 1.10 or later: older servers refuse a value.
 
 ## Images
 
