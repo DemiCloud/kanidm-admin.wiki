@@ -26,7 +26,7 @@ On Linux, make the file executable with `chmod +x`.
 
 ## macOS
 
-The macOS builds start with the release after v0.6.1 and need macOS 12 or later.
+The macOS builds start with v0.7.0 and need macOS 12 or later.
 Unzip the download and move `kanidm-admin.app` where you like. The app is not
 signed with a developer certificate or notarised, so macOS blocks a downloaded
 copy until you allow it in **System Settings > Privacy & Security**.
