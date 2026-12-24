@@ -17,8 +17,7 @@ Double-click a row, or choose **Open**. A read-only session can view everything.
 |---|---|
 | Details | Names, email, legal name (people) or *Managed by* (service accounts), validity dates and POSIX |
 | Groups | Direct and inherited membership, with privileged groups marked |
-| Credentials | People: what is set, removal and reset links |
-| API tokens | Service accounts: tokens and the password |
+| Credentials | What is set and its removal; reset links for people, API tokens for service accounts |
 | SSH keys | Public keys on the account |
 | POSIX | Shown when POSIX is on: GID, login shell and, for people, the POSIX password |
 | RADIUS | People: the RADIUS secret |
@@ -81,18 +80,23 @@ and press Delete. This asks for confirmation and needs write mode. The session k
 **Current** column; revoking it may sign the app out (not if entering write mode
 has since given the app a new session).
 
-## API tokens
+## Service account credentials
 
-For a service account, create a token with a label, an optional expiry date and,
-if needed, write access. The token is shown once, so store it immediately.
-To destroy one, right-click it and choose **Remove**, or select it and press
-Delete. Destroying a token stops anything that uses it.
+The **Credentials** tab of a service account lists its password, if set, and its
+API tokens, with the type of each.
 
-The same tab says whether the account has a password. **Generate Password**
-sets a new random one, shown once. **Remove Password** deletes it; API tokens
-keep working. An account that may list the tokens but not see the password,
-such as `admin` looking at a service account, shows **Password not visible to
-this account** instead.
+**Add API Token** creates a token with a label, an optional expiry date and, if
+needed, write access. **Generate Password** sets a new random password. Either
+secret is shown once, so store it immediately.
+
+To remove a password or destroy a token, right-click it and choose **Remove**,
+or select it and press Delete. Anything that uses it stops working. Removing the
+password leaves the tokens. A password row also offers **Generate New
+Password**.
+
+An account that may list the tokens but not see the password, such as `admin`
+looking at a service account, shows **Password not visible to this account** and
+lists only the tokens.
 
 ## POSIX
 
